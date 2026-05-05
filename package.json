@@ -1,0 +1,17 @@
+{
+  "name": "cpu-scheduler",
+  "version": "2.0.0",
+  "description": "CPU Scheduling Algorithms Simulator — Full-Stack React + Node.js",
+  "private": true,
+  "scripts": {
+    "install:all": "cd client && npm install && cd ../server && npm install",
+    "dev":         "concurrently \"cd client && npm run dev\" \"cd server && npm run dev\"",
+    "dev:client":  "cd client && npm run dev",
+    "dev:server":  "cd server && npm run dev",
+    "build":       "cd client && npm run build",
+    "preview":     "cd client && npm run preview"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
